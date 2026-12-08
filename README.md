@@ -32,6 +32,7 @@ This repository is used to track the progress and hold the files of a little pro
 * 'Stardew Valley Tribune' was not abbrevated to avoid confusion with the [Swedish public television broadcaster 'SVT'](https://en.wikipedia.org/wiki/Sveriges_Television).
 * House numbering format was rearranged to match the one used in Sweden, like '2 Willow Lane' → 'Willow Lane 2'.
 * 'Glacierfish Jr.' was renamed to 'Son of the Glacierfish', since 'junior' is (seemingly) mostly used in Swedish work titles.
+* 'Squid' and 'Octopus' was translated using 'Ten-armed inkfish' and 'Eight-armed inkfish' suffixes, respectively, since the Swedish language lacks separate fish names to distinguish them.
 * 'Journey of the Prairie King' was renamed to 'The Story of the Prairie King' to avoid awkward phrasing while keeping the `___ of the ___` format in Swedish.
 * 'Critical hit' was translated as 'Bonus damage'.
 * 'Sign Of The Vessel' was translated as 'Sign of The Savior'.
@@ -53,7 +54,7 @@ This repository is used to track the progress and hold the files of a little pro
 
 <!-- Palette: red → orange → yellow → 90C511 → forestgreen -->
 [Text_1_5_6]: https://img.shields.io/badge/100%25-forestgreen?logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAA4AAAAOAgMAAABiJsVCAAAABGdBTUEAALGPC%2FxhBQAAAAFzUkdCAK7OHOkAAAAJUExURUdwTP%2F%2F%2F%2F%2F%2F%2F+ZwRTAAAAACdFJOUwCWb%2F%2F7SQAAAEFJREFUCNdjYGBoYGBgYAJiBg4QocWgwMCg0AAUVFACcjU0QGILGBhEQZIODkBCgMWRgYHVxcWBwcHFFSjByOgAALwsBiifvOk+AAAAAElFTkSuQmCC
-[Text_1_6_8]: https://img.shields.io/badge/74.2%25-90C511?logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAA4AAAAOAgMAAABiJsVCAAAABGdBTUEAALGPC%2FxhBQAAAAFzUkdCAK7OHOkAAAAJUExURUdwTP%2F%2F%2F%2F%2F%2F%2F+ZwRTAAAAACdFJOUwCWb%2F%2F7SQAAAEFJREFUCNdjYGBoYGBgYAJiBg4QocWgwMCg0AAUVFACcjU0QGILGBhEQZIODkBCgMWRgYHVxcWBwcHFFSjByOgAALwsBiifvOk+AAAAAElFTkSuQmCC
+[Text_1_6_8]: https://img.shields.io/badge/87.5%25-90C511?logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAA4AAAAOAgMAAABiJsVCAAAABGdBTUEAALGPC%2FxhBQAAAAFzUkdCAK7OHOkAAAAJUExURUdwTP%2F%2F%2F%2F%2F%2F%2F+ZwRTAAAAACdFJOUwCWb%2F%2F7SQAAAEFJREFUCNdjYGBoYGBgYAJiBg4QocWgwMCg0AAUVFACcjU0QGILGBhEQZIODkBCgMWRgYHVxcWBwcHFFSjByOgAALwsBiifvOk+AAAAAElFTkSuQmCC
 [Text_1_6_15]: https://img.shields.io/badge/00.0%25-red?logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAA4AAAAOAgMAAABiJsVCAAAABGdBTUEAALGPC%2FxhBQAAAAFzUkdCAK7OHOkAAAAJUExURUdwTP%2F%2F%2F%2F%2F%2F%2F+ZwRTAAAAACdFJOUwCWb%2F%2F7SQAAAEFJREFUCNdjYGBoYGBgYAJiBg4QocWgwMCg0AAUVFACcjU0QGILGBhEQZIODkBCgMWRgYHVxcWBwcHFFSjByOgAALwsBiifvOk+AAAAAElFTkSuQmCC
 [Text_1_5_6_link]: https://github.com/Regnander/stardew-valley-swedish/issues/1 "View detailed progress"
 [Text_1_6_8_link]: https://github.com/Regnander/stardew-valley-swedish/issues/29 "View detailed progress"
