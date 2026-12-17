@@ -788,7 +788,7 @@
   "Chat_GuessRacer_9": "{0} satsar stort på {1}!",
   "Chat_GuessRacer_10": "{0} är säker på att {1} kommer vinna!",
   "Chat_RaceSabotage_1": "Det går ett rykte om att nästa lopp är uppgjort...",
-  "Chat_RaceSabotage_2": "Obehagliga skrattekofonier hördes bakom Sandys Oas...",
+  "Chat_RaceSabotage_2": "Obehagligt skratt hördes bakom Oasen...",
   "Chat_RaceSabotage_3": "Spelet är riggat...",
   "Chat_RaceSabotage_4": "Kapplöpningsbanan ser lite hal ut...",
   "Chat_RaceSabotage_5": "De små deltagarna ser nervösa ut inför nästa lopp...",
@@ -800,7 +800,7 @@
   "Chat_RaceWinners_Final": "och {0}!",
   "Chat_CalicoStatue_Activated": "Calico-staty: {0}",
   "Tomorrow": "I morgon...",
-  "Chat_HardModeSkullCaveActivated": "{0} bröt ett uråldrigt magiskt skyddssigill i Skallgrottan. I natt kommer kraftfulla monster att stiga upp från djupet...",
-  "Chat_HardModeSkullCaveDeactivated": "{0} återställde ett uråldrigt magiskt skyddssigill i Skallgrottan. I morgon återgår allting till det normala..",
+  "Chat_HardModeSkullCaveActivated": "{0} tog bort ett uråldrigt magiskydd i Dödskallegrottan. I natt kommer kraftfulla monster att stiga upp från djupet...",
+  "Chat_HardModeSkullCaveDeactivated": "{0} återställde ett uråldrigt magiskydd i Dödskallegrottan. I morgon återgår allting till det normala..",
   "BirthdayOrder": "Dag {0}, {1}"
 }
